@@ -1,6 +1,6 @@
 # EcoDrop-reverse-vending-machine
 
-Smart campus recycling station and anonymous rewards ecosystem built by Team Fast & Curious (placed 3rd at Startup Pitch / 4th at Problem Hunt Entrepreneurship Idea).
+Smart campus recycling station and anonymous rewards ecosystem built by **Team Fast & Curious** (placed **3rd** at Startup Pitch / **4th** at Problem Hunt Entrepreneurship Idea).
 
 ## Overview
 EcoDrop encourages students to recycle plastic bottles and aluminium cans at the point of disposal without requiring accounts or collecting personal data. Sorted recyclables are sold in bulk to scrap aggregators to fund a canteen voucher reimbursement pool.
